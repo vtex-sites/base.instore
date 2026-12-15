@@ -4451,10 +4451,10 @@
     kebab-hash "^0.1.2"
     webpack-assets-manifest "^4.0.6"
 
-"@vtexlab/gatsby-theme-instore-core@3.58.0":
-  version "3.58.0"
-  resolved "https://registry.yarnpkg.com/@vtexlab/gatsby-theme-instore-core/-/gatsby-theme-instore-core-3.58.0.tgz#5ed53a2ac9b5893273a79fc72629d904f61c51f9"
-  integrity sha512-yeiuqJpJs9ABW1RmmrK9Xo1H0Ay+LLks210KLYCXpt8J70VZ0hw8uOW/G4BAmpatklzMt2ghQQ4uZE6nUpEBaQ==
+"@vtexlab/gatsby-theme-instore-core@3.58.1":
+  version "3.58.1"
+  resolved "https://registry.yarnpkg.com/@vtexlab/gatsby-theme-instore-core/-/gatsby-theme-instore-core-3.58.1.tgz#a90f43d8ec588b5503ddedc6d91be416dd856dff"
+  integrity sha512-uJouY1S+SMPbtNnL93wc0FAw0krRRblpWWyYs6Z8wf6hegOIq07d4cYdsEVHnlSEsDxN4lF5MQxBHFJSsEFZYA==
   dependencies:
     "@babel/core" "^7.17.8"
     "@babel/plugin-transform-typescript" "^7.13.0"
